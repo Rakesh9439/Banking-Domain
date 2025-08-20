@@ -9,8 +9,8 @@ spring:
     name: AUTHSERVICE   # MUST match exactly with lb://AUTHSERVICE
   datasource:
     url: jdbc:mysql://localhost:3306/authservicebanking-19-august_db
-    username: root
-    password: rakesh@#1997
+    username: 
+    password: 
   jpa:
     hibernate:
       ddl-auto: update
